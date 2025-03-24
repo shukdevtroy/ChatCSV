@@ -21,7 +21,8 @@ def main():
                 OpenAI(temperature=0, api_key=api_key), 
                 csv_file, 
                 verbose=True,
-                agent_type=AgentType.ZERO_SHOT_REACT_DESCRIPTION
+                agent_type=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
+                allow_dangerous_code=True
             )
             
             # User question input
