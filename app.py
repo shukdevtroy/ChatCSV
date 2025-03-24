@@ -1,4 +1,4 @@
-from langchain_experimental.agents. import create_csv_agent
+from langchain_experimental.agents import create_csv_agent
 from langchain.agents.agent_types import AgentType
 from langchain.llms import OpenAI
 import streamlit as st
